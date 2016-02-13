@@ -33,6 +33,11 @@ https://trello.com/c/TqEW5Csm/71--
 
 ※Build.gradleを右クリック→Run Build(1)だと立ち上がりませんでした。
 
+【追記】
+* ツールバーからView→ToolWindows→Gradleで、Gradle Taskが開く。
+* Gradle TaskからTasks→application→bootRunをダブルクリックする。
+　※Debugで起動したい場合は右クリックでDebugをクリックする。
+
 #ローカルホストにアクセス
 * Webブラウザからhttp://localhost:8080/にアクセス
 

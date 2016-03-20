@@ -39,8 +39,10 @@ https://trello.com/c/TqEW5Csm/71--
  * ※Debugで起動したい場合は右クリックでDebugをクリックする。
 
 #ローカルホストにアクセス
-* Webブラウザからhttp://localhost:8080/にアクセス
+* Webブラウザからhttp://localhost:18081/にアクセス
 
+【追記】
+http://localhost:8080/よりセキュリティの都合上、変更
 ※http://localhost:8080/loginに飛ばされてユーザー名とパスワードの入力エリアが表示される？
 
 【追記】
